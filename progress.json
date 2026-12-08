@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-13T00:09:47.069Z",
+  "generated_at": "2026-12-08T01:27:53.972Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -486,6 +486,19 @@
       "path": "math/0035-matrix-calculus-identities",
       "first_solved_at": "2026-10-13T00:09:44.856Z",
       "last_pushed_at": "2026-10-13T00:09:44.856Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-08T01:27:53.184Z",
+      "last_pushed_at": "2026-12-08T01:27:53.184Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
